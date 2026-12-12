@@ -41,7 +41,7 @@ I'm a 3rd-year Information Technology student (Information Systems Development) 
 
 **Tools**
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,idea" alt="Tools" />
+<img src="https://skillicons.dev/icons?i=git,github,docker,vscode,idea" alt="Tools" />
 
 ---
 
