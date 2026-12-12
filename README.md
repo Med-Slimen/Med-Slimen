@@ -69,7 +69,6 @@ A fully responsive web platform for an environmental project fighting waste that
 | ---- | ------- | ------ |
 | Web Developer Intern | **EliteTech Consulting** – Gabès | Jan 2026 – Feb 2026 |
 | Web Developer Intern | **Hammamet Valley Hub (HVH)** – Hammamet | Jan 2025 – Feb 2025 |
-| Designer | **Orange Tech Club** – ISET Nabeul | Club member |
 
 ## 🎓 Education
 
